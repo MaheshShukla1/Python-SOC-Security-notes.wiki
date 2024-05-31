@@ -1,7 +1,5 @@
 ### 1. Basic GET Request
 
-python
-
 Copy code
 
 ``import requests  
@@ -17,8 +15,6 @@ print(response.json())``
 
 ### 2. GET Request with Parameters
 
-python
-
 Copy code
 
 `import requests  params = {'userId': 1} response = requests.get('https://jsonplaceholder.typicode.com/posts', params=params) print(response.url) print(response.json())`
@@ -30,8 +26,6 @@ Copy code
 
 ### 3. Handling Response Headers
 
-python
-
 Copy code
 
 `import requests  response = requests.get('https://jsonplaceholder.typicode.com/posts/1') print(response.headers)`
@@ -41,8 +35,6 @@ Copy code
 - `response.headers` returns the headers of the response.
 
 ### 4. POST Request with JSON Data
-
-python
 
 Copy code
 
@@ -55,8 +47,6 @@ Copy code
 
 ### 5. POST Request with Form Data
 
-python
-
 Copy code
 
 `import requests  data = {     'username': 'user',     'password': 'pass' } response = requests.post('https://httpbin.org/post', data=data) print(response.json())`
@@ -66,8 +56,6 @@ Copy code
 - `data` sends form-encoded data in the POST request.
 
 ### 6. PUT Request
-
-python
 
 Copy code
 
@@ -79,8 +67,6 @@ Copy code
 
 ### 7. DELETE Request
 
-python
-
 Copy code
 
 `import requests  response = requests.delete('https://jsonplaceholder.typicode.com/posts/1') print(response.status_code)`
@@ -90,8 +76,6 @@ Copy code
 - `requests.delete(url)` sends a DELETE request to the specified URL.
 
 ### 8. Handling Timeout
-
-python
 
 Copy code
 
@@ -104,8 +88,6 @@ Copy code
 
 ### 9. Custom Headers
 
-python
-
 Copy code
 
 `import requests  headers = {     'User-Agent': 'my-app/0.0.1' } response = requests.get('https://httpbin.org/headers', headers=headers) print(response.json())`
@@ -116,8 +98,6 @@ Copy code
 
 ### 10. Authentication
 
-python
-
 Copy code
 
 `import requests  response = requests.get('https://httpbin.org/basic-auth/user/pass', auth=('user', 'pass')) print(response.status_code)`
@@ -127,8 +107,6 @@ Copy code
 - `auth` provides basic authentication credentials.
 
 ### 11. Handling Redirects
-
-python
 
 Copy code
 
