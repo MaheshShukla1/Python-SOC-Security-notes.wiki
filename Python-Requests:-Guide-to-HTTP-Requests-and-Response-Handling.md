@@ -1,5 +1,14 @@
 # Using Requests in Python: A Quickstart Guide
 
+## Table of Content
+1. [Introduction](#introduction)
+2. [Installation and Setup](#installation-and-setup)
+3. [Making a Request](#making-a-request)
+4. [Custom Headers](#custom-headers)
+5. [Error Handling](#error-handling)
+6. [Session Objects](#session-objects)
+7. [File Uploads](#file-uploads)
+
 ## Introduction
 Welcome to the Quickstart guide for using the Requests library in Python! This guide will help you get started with making HTTP requests and handling responses effectively using Requests.
 
@@ -8,7 +17,7 @@ Before you begin, ensure that Requests is installed and up-to-date. You can inst
 ```python
 pip install requests
 ```
-Making a Request
+## Making a Request
 To start using Requests, import the module
 ```python
 import requests
@@ -52,7 +61,7 @@ For non-text responses like images, access the content as bytes
 ```python
 r.content
 ```
-Custom Headers
+### Custom Headers 
 Add custom HTTP headers using the headers parameter
 ```python
 headers = {'user-agent': 'my-app/0.0.1'}
@@ -80,7 +89,7 @@ Set a timeout for the request to avoid hanging indefinitely
 ```python
 requests.get(url, timeout=0.001)
 ```
-Error Handling
+### Error Handling
 Requests handles various exceptions like ConnectionError, HTTPError, Timeout, and TooManyRedirects.
 ```python
 import requests
